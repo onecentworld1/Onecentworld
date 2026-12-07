@@ -186,7 +186,7 @@ async function loadCampaigns() {
       return '<article class="campaign-card">' + image + '<div class="campaign-content"><h3>' + escapeHtml(c.title || 'Campaign') + '</h3><p>' + escapeHtml(c.description || '') + '</p><div class="campaign-numbers"><span>Raised: ' + raised.toLocaleString() + '</span><span>Goal: ' + goal.toLocaleString() + '</span></div><div class="campaign-track"><span style="width:' + pct + '%"></span></div><small class="sub">' + Math.round(pct) + '% of goal</small></div></article>';
     }).join('');
   } catch (error) {
-    target.innerHTML = '<p class="campaign-empty">Campaigns could not be loaded. Please check the Supabase URL, key, and campaigns table access.</p>';
+    target.innerHTML = '<p class="campaign-empty">Connection error: ' + escapeHtml(error.message) + '</p>';
     console.error('ONE CENT campaigns:', error);
   }
 }
