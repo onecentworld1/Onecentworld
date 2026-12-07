@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ح<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -173,7 +173,10 @@ async function loadCampaigns() {
   try {
     const endpoint = SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/campaigns?select=id,title,description,goal_amount,raised_amount,image_url,status&status=eq.active&order=created_at.desc';
     const response = await fetch(endpoint,{headers: {'apikey': SUPABASE_KEY}});
-    if (!response.ok) throw new Error('Supabase response ' + response.status);
+    if (!response.ok) {
+  const details = await response.text();
+  throw new Error('HTTP ' + response.status + ': ' + details);
+}
     const rows = await response.json();
     if (!rows.length) { target.innerHTML = '<p class="campaign-empty">There are no active campaigns published yet.</p>'; return; }
     target.innerHTML = rows.map(c => {
