@@ -329,8 +329,10 @@ function oneCentSetLanguage(lang){
     b.classList.toggle("active",b.dataset.language===lang);
     b.setAttribute("aria-pressed",b.dataset.language===lang?"true":"false");
   });
+  // Translate text-only elements. Never replace container innerHTML here:
+  // doing so would recreate the language buttons and remove their click listeners.
   document.querySelectorAll("body *").forEach(el=>{
-    if(el.children.length===0 || ["H1","H2","H3","P","DIV","A","BUTTON","LABEL","OPTION"].includes(el.tagName)){
+    if(el.children.length===0){
       const original=el.getAttribute("data-en-html") || el.innerHTML;
       if(!el.hasAttribute("data-en-html")) el.setAttribute("data-en-html",original);
       el.innerHTML=lang==="en"?original:(dict && dict[original]!==undefined?dict[original]:original);
