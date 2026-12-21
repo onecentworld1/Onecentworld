@@ -190,10 +190,7 @@
          href="https://etherscan.io/address/0xb4227f2cb45784AEAc8dB6b55b6D480D3d40FD1b">
         View Wallet on Etherscan
       </a>
-      <p style="margin-top:20px;font-size:13px;color:#b5c0b8">
-        Please use Ethereum network only. Do not send tokens through other networks.
-        Payments are not automatically verified yet. Keep your transaction ID.
-      </p>
+      <p style="margin-top:20px;font-size:13px;color:#b5c0b8">Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.</p>
     </div>
     
 <div class="card">
@@ -206,17 +203,13 @@
     onclick="navigator.clipboard.writeText('UQCEj9UQuUtXd0swxf_7WyyuxbQp2zfghgU9Ic7ZDcAYPe7B')">
     Copy TON Wallet Address
   </button>
-  <p style="margin-top:20px;font-size:13px;">
-    Please send TON on the TON network only.
-    Payments are not automatically verified yet.
-    Keep your transaction ID for confirmation.
-  </p>
+  <p style="margin-top:20px;font-size:13px;">Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.</p>
 </div>
 
   </div>
   
 <div class="card" id="donation-report">
-  <h3>Report Your Donation</h3>
+  <h3>Verify Your Donation</h3>
   <p>Thank you for supporting animals. Submit your transaction details below.</p>
 
   <form id="donation-form">
@@ -228,16 +221,13 @@
       <option value="TON">TON</option>
     </select>
 
-    <label>Amount</label>
-    <input type="number" id="donation-amount" step="any" min="0" required placeholder="Donation amount">
-
     <label>Transaction ID (Hash)</label>
     <input type="text" id="donation-tx" required placeholder="Enter transaction ID">
 
     <label>Your name (optional)</label>
     <input type="text" id="donor-name" placeholder="Your name">
 
-    <button class="btn primary" type="submit">Submit Donation Report</button>
+    <button class="btn primary" type="submit">Verify Donation</button>
   </form>
   <p id="donation-message"></p>
 </div>
@@ -282,10 +272,12 @@ fa: {
 "Your support helps us build a more compassionate world.":"حمایت شما به ساخت جهانی مهربان‌تر کمک می‌کند.",
 "Ethereum Network (ERC20)":"شبکه اتریوم (ERC20)","Accepted currencies: ETH and USDT (ERC20) only.":"ارزهای قابل قبول: فقط ETH و USDT روی شبکه ERC20.",
 "View Wallet on Etherscan":"مشاهده کیف پول در Etherscan","TON Network":"شبکه TON","Accepted currency: TON":"ارز قابل قبول: TON",
-"Copy TON Wallet Address":"کپی آدرس کیف پول TON","Report Your Donation":"ثبت گزارش کمک مالی",
+"Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"فقط ETH یا USDT را روی شبکه اتریوم (ERC20) ارسال کنید. پس از ارسال، هش تراکنش را در فرم زیر وارد کنید. پیش از ثبت کمک، تراکنش در بلاک‌چین بررسی می‌شود و فقط پرداخت تأییدشده در مجموع کمپین محاسبه خواهد شد. هش تراکنش را نگه دارید.",
+"Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"فقط TON را روی شبکه TON ارسال کنید. پس از ارسال، هش تراکنش را در فرم زیر وارد کنید. پیش از ثبت کمک، تراکنش در بلاک‌چین بررسی می‌شود و فقط پرداخت تأییدشده در مجموع کمپین محاسبه خواهد شد. هش تراکنش را نگه دارید.",
+"Copy TON Wallet Address":"کپی آدرس کیف پول TON","Verify Your Donation":"تأیید کمک مالی",
 "Thank you for supporting animals. Submit your transaction details below.":"از حمایت شما از حیوانات سپاسگزاریم. اطلاعات تراکنش را در زیر وارد کنید.",
-"Cryptocurrency":"ارز دیجیتال","Select currency":"انتخاب ارز","Amount":"مبلغ","Transaction ID (Hash)":"شناسه تراکنش (Hash)",
-"Your name (optional)":"نام شما (اختیاری)","Submit Donation Report":"ارسال گزارش کمک مالی"
+"Cryptocurrency":"ارز دیجیتال","Select currency":"انتخاب ارز","Transaction ID (Hash)":"شناسه تراکنش (Hash)",
+"Your name (optional)":"نام شما (اختیاری)","Verify Donation":"تأیید کمک مالی"
 },
 ar: {
 "Our mission":"مهمتنا","The platform":"المنصة","Animal care":"رعاية الحيوانات","Transparency":"الشفافية",
@@ -314,10 +306,12 @@ ar: {
 "Your support helps us build a more compassionate world.":"يساعد دعمك في بناء عالم أكثر رحمة.",
 "Ethereum Network (ERC20)":"شبكة Ethereum (ERC20)","Accepted currencies: ETH and USDT (ERC20) only.":"العملات المقبولة: ETH وUSDT على شبكة ERC20 فقط.",
 "View Wallet on Etherscan":"عرض المحفظة على Etherscan","TON Network":"شبكة TON","Accepted currency: TON":"العملة المقبولة: TON",
-"Copy TON Wallet Address":"نسخ عنوان محفظة TON","Report Your Donation":"الإبلاغ عن تبرعك",
+"Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"أرسل ETH أو USDT فقط عبر شبكة Ethereum (ERC20). بعد الإرسال، أدخل معرّف المعاملة أدناه. نتحقق من المعاملة على البلوكشين قبل تسجيل التبرع، ولا تُضاف إلى إجمالي الحملة إلا المدفوعات المؤكدة. احتفظ بمعرّف المعاملة.",
+"Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"أرسل TON فقط عبر شبكة TON. بعد الإرسال، أدخل معرّف المعاملة أدناه. نتحقق من المعاملة على البلوكشين قبل تسجيل التبرع، ولا تُضاف إلى إجمالي الحملة إلا المدفوعات المؤكدة. احتفظ بمعرّف المعاملة.",
+"Copy TON Wallet Address":"نسخ عنوان محفظة TON","Verify Your Donation":"تأكيد تبرعك",
 "Thank you for supporting animals. Submit your transaction details below.":"شكراً لدعم الحيوانات. أرسل تفاصيل معاملتك أدناه.",
-"Cryptocurrency":"العملة الرقمية","Select currency":"اختر العملة","Amount":"المبلغ","Transaction ID (Hash)":"معرّف المعاملة (Hash)",
-"Your name (optional)":"اسمك (اختياري)","Submit Donation Report":"إرسال تقرير التبرع"
+"Cryptocurrency":"العملة الرقمية","Select currency":"اختر العملة","Transaction ID (Hash)":"معرّف المعاملة (Hash)",
+"Your name (optional)":"اسمك (اختياري)","Verify Donation":"تأكيد التبرع"
 }
 };
 function oneCentSetLanguage(lang){
@@ -388,7 +382,6 @@ loadCampaigns();
 
   const message = document.getElementById('donation-message');
   const currency = document.getElementById('donation-currency').value;
-  const amount = Number(document.getElementById('donation-amount').value);
   const tx = document.getElementById('donation-tx').value.trim();
   const name = document.getElementById('donor-name').value.trim();
 
