@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+<meta name="description" content="ONE CENT WORLD is a global community built around kindness, transparency and animal welfare. Discover our mission and support campaigns helping stray dogs and cats.">
+<meta name="theme-color" content="#101715">
+<title>ONE CENT WORLD | Animal Welfare & Transparent Campaigns</title>
+<link rel="canonical" href="https://onecentworld1.github.io/Onecentworld/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="ONE CENT WORLD | One Chance. One Kindness. One World.">
+<meta property="og:description" content="A global community built on kindness, transparency and support for animals in need.">
+<meta property="og:url" content="https://onecentworld1.github.io/Onecentworld/">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ONE CENT WORLD">
+<meta name="twitter:description" content="Discover our mission and support animal welfare campaigns.">
+<meta name="robots" content="index, follow">
+
+  <style>
+    :root{--bg:#0c1210;--panel:#141e19;--panel2:#19251f;--gold:#d9b66b;--cream:#f5f0e5;--muted:#b5c0b8;--green:#83b89a;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(12,18,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:2px;font-size:19px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--gold)}
+    .language-switch{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+    .lang{border:1px solid var(--line);padding:8px 12px;border-radius:30px;color:var(--gold);font-size:12px;background:transparent;cursor:pointer}
+    .lang.active{background:var(--gold);color:#171710}
+    body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+    body[dir="rtl"] nav,body[dir="rtl"] .foot{direction:rtl}
+    body[dir="rtl"] .section-head,body[dir="rtl"] .lead,body[dir="rtl"] .card,body[dir="rtl"] .campaign-content,body[dir="rtl"] #donation-form{text-align:right}
+    body[dir="rtl"] .campaign-numbers{direction:rtl}
+    .hero{padding:92px 0 78px;background:radial-gradient(ellipse at 75% 15%,rgba(217,182,107,.14),transparent 38%),radial-gradient(ellipse at 10% 80%,rgba(74,132,99,.18),transparent 35%)}
+    .eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:bold}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-2px;margin:18px 0}
+    h1 em{font-style:normal;color:var(--gold)}.lead{max-width:650px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:7px;font-weight:bold;font-size:14px}
+    .primary{background:var(--gold);color:#171710}.secondary{border:1px solid var(--line);color:var(--cream)}
+    .hero-note{margin-top:34px;color:#89978e;font-size:12px}
+    section{padding:76px 0}.section-head{max-width:690px;margin-bottom:32px}
+    h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:10px 0 14px}
+    .sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:15px;padding:27px;min-height:220px}
+    .icon{font-size:29px}.card h3{font-size:21px;margin:13px 0 7px}.card p{color:var(--muted);margin:0}
+    .gold{color:var(--gold)}.animal{background:linear-gradient(120deg,#17251d,#17201b)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .step{border-top:1px solid var(--gold);padding:20px 4px}.num{font-size:12px;color:var(--gold);letter-spacing:2px}
+    .step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:14px}
+    .transparency{background:#111a15;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .notice{border:1px solid rgba(217,182,107,.35);background:rgba(217,182,107,.07);padding:18px 20px;border-radius:10px;color:#e9ddc2;font-size:14px}
+    .cta{padding:55px;border-radius:18px;background:linear-gradient(120deg,#24352b,#17231c);border:1px solid var(--line);text-align:center}
+    .cta p{color:var(--muted);max-width:600px;margin:0 auto 22px}
+    footer{padding:30px 0;color:#89978e;font-size:12px;border-top:1px solid var(--line)}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+    .campaign-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .campaign-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}
+    .campaign-card img{width:100%;height:180px;object-fit:cover;display:block;background:var(--panel2)}
+    .campaign-content{padding:20px}.campaign-content h3{margin:0 0 9px;font-size:21px}
+    .campaign-content p{color:var(--muted);margin:0 0 15px;white-space:pre-line}
+    .campaign-numbers{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+    .campaign-track{height:8px;background:#29352d;border-radius:20px;overflow:hidden;margin:12px 0}
+    .campaign-track span{height:100%;display:block;background:var(--gold);width:0}
+    .campaign-empty{border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--muted)}
+
+    @media(max-width:700px){nav{display:none}.hero{padding:68px 0 58px}.grid,.steps{grid-template-columns:1fr}section{padding:58px 0}.cta{padding:32px 20px}.lead{font-size:16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">ONE <span>CENT</span> WORLD</a>
+    <nav>
+      <a href="#mission">Our mission</a><a href="#experience">The platform</a><a href="#animals">Animal care</a><a href="#transparency">Transparency</a>
+    </nav>
+    <div class="language-switch" aria-label="Choose language">
+      <button type="button" class="lang active" data-language="en">EN</button>
+      <button type="button" class="lang" data-language="fa">فارسی</button>
+      <button type="button" class="lang" data-language="ar">العربية</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">A world connected by kindness</div>
+      <h1>One Chance.<br><em>One Kindness.</em><br>One World.</h1>
+      <p class="lead">A global community bringing people together through meaningful experiences, exciting opportunities and real support for animals in need.</p>
+      <div class="actions">
+        <a class="btn primary" href="#mission">Discover our mission</a>
+        <a class="btn secondary" href="#animals">Support animal care</a>
+      </div>
+      <div class="hero-note">A new kind of global community — built on trust, fairness and compassion.</div>
+    </div>
+  </section>
+
+  <section id="mission">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Why we exist</div>
+        <h2>Small actions can create <span class="gold">a bigger change.</span></h2>
+        <p class="sub">ONE CENT WORLD is being built as a platform where participation can create positive experiences for people and practical help for animals.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">🌍</div><h3>A worldwide community</h3>
+          <p>Bring people together across borders around a shared belief: every contribution to a kinder world matters.</p>
+        </article>
+        <article class="card animal" id="animals">
+          <div class="icon">🐾</div><h3>Care for animals</h3>
+          <p>Our first social-impact focus is supporting homeless dogs and cats through responsible, transparent partnerships with animal-care groups.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">The platform</div>
+        <h2>More than a prize. <span class="gold">A shared purpose.</span></h2>
+        <p class="sub">The platform is being developed in clear stages. Any future prize activity will launch only after the relevant legal, fairness and payment requirements are met.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">01 / CONNECT</div><h3>Join the community</h3><p>Discover the mission, follow updates and learn how the platform works.</p></div>
+        <div class="step"><div class="num">02 / TAKE PART</div><h3>Meaningful experiences</h3><p>Explore future activities and prize opportunities when they are available in your region.</p></div>
+        <div class="step"><div class="num">03 / MAKE AN IMPACT</div><h3>Help animals</h3><p>Follow verified projects and see clear updates about support delivered to animal-care partners.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="transparency" id="transparency">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Trust comes first</div>
+        <h2>Kindness deserves <span class="gold">transparency.</span></h2>
+        <p class="sub">We believe people should be able to understand where support goes and how projects are carried out.</p>
+      </div>
+      <div class="notice"><strong>Our promise:</strong> We will publish project details and evidence of support as verified information becomes available. No donation totals, winners or payments will be displayed unless they have actually occurred and can be substantiated.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div class="eyebrow">Be part of the beginning</div>
+        <h2>Let's make kindness <span class="gold">go further.</span></h2>
+        <p>ONE CENT WORLD is at the beginning of its journey. Follow the mission as we build a fair, responsible and compassionate global platform.</p>
+        <a class="btn primary" href="#mission">Follow our journey</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="campaigns" class="campaigns-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">ONE CENT initiatives</div>
+        <h2>Our <span class="gold">campaigns</span></h2>
+        <p class="sub">Follow active campaigns and their verified progress.</p>
+      </div>
+      <div id="campaign-list" class="campaign-grid" aria-live="polite">
+        <p class="sub">Loading campaigns…</p>
+      </div>
+    </div>
+  </section>
+
+  
+<section id="donate" style="padding:60px 0;background:#111a15;color:#f5f0e5">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">SUPPORT OUR MISSION</div>
+      <h2>Support Animals <span class="gold">with Crypto</span></h2>
+      <p class="sub">Your support helps us build a more compassionate world.</p>
+    </div>
+    <div class="card">
+      <h3>Ethereum Network (ERC20)</h3>
+      <p>Accepted currencies: ETH and USDT (ERC20) only.</p>
+      <p style="overflow-wrap:anywhere;margin:20px 0;color:#d9b66b">
+        0xb4227f2cb45784AEAc8dB6b55b6D480D3d40FD1b
+      </p>
+      <a class="btn primary" target="_blank" rel="noopener"
+         href="https://etherscan.io/address/0xb4227f2cb45784AEAc8dB6b55b6D480D3d40FD1b">
+        View Wallet on Etherscan
+      </a>
+      <p style="margin-top:20px;font-size:13px;color:#b5c0b8">Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.</p>
+    </div>
+    
+<div class="card">
+  <h3>TON Network</h3>
+  <p>Accepted currency: TON</p>
+  <p style="overflow-wrap:anywhere;margin:20px 0;">
+    UQCEj9UQuUtXd0swxf_7WyyuxbQp2zfghgU9Ic7ZDcAYPe7B
+  </p>
+  <button class="btn primary"
+    onclick="navigator.clipboard.writeText('UQCEj9UQuUtXd0swxf_7WyyuxbQp2zfghgU9Ic7ZDcAYPe7B')">
+    Copy TON Wallet Address
+  </button>
+  <p style="margin-top:20px;font-size:13px;">Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.</p>
+</div>
+
+  </div>
+  
+<div class="card" id="donation-report">
+  <h3>Verify Your Donation</h3>
+  <p>Thank you for supporting animals. Submit your transaction details below.</p>
+
+  <form id="donation-form">
+    <label>Cryptocurrency</label>
+    <select id="donation-currency" required>
+      <option value="">Select currency</option>
+      <option value="ETH">ETH</option>
+      <option value="USDT">USDT (ERC20)</option>
+      <option value="TON">TON</option>
+    </select>
+
+    <label>Transaction ID (Hash)</label>
+    <input type="text" id="donation-tx" required placeholder="Enter transaction ID">
+
+    <label>Your name (optional)</label>
+    <input type="text" id="donor-name" placeholder="Your name">
+
+    <button class="btn primary" type="submit">Verify Donation</button>
+  </form>
+  <p id="donation-message"></p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="year"></span> ONE CENT WORLD. All rights reserved.</div>
+    <div>One Chance. One Kindness. One World.</div>
+  </div>
+</footer>
+
+<script>
+const ONECENT_TRANSLATIONS = {
+fa: {
+"Our mission":"ماموریت ما","The platform":"پلتفرم","Animal care":"حمایت از حیوانات","Transparency":"شفافیت",
+"A world connected by kindness":"جهانی پیوندخورده با مهربانی",
+"One Chance.<br><em>One Kindness.</em><br>One World.":"یک فرصت.<br><em>یک مهربانی.</em><br>یک جهان.",
+"A global community bringing people together through meaningful experiences, exciting opportunities and real support for animals in need.":"جامعه‌ای جهانی برای پیوند دادن انسان‌ها از راه تجربه‌های ارزشمند، فرصت‌های تازه و حمایت واقعی از حیوانات نیازمند.",
+"Discover our mission":"آشنایی با مأموریت ما","Support animal care":"حمایت از حیوانات",
+"A new kind of global community — built on trust, fairness and compassion.":"جامعه‌ای جهانی بر پایه اعتماد، انصاف و مهربانی.",
+"Why we exist":"چرا اینجا هستیم","Small actions can create <span class=\"gold\">a bigger change.</span>":"کارهای کوچک می‌توانند <span class=\"gold\">تغییری بزرگ بسازند.</span>",
+"ONE CENT WORLD is being built as a platform where participation can create positive experiences for people and practical help for animals.":"ONE CENT WORLD بستری است برای مشارکت در تجربه‌های مثبت انسانی و کمک عملی به حیوانات.",
+"A worldwide community":"جامعه‌ای جهانی","Bring people together across borders around a shared belief: every contribution to a kinder world matters.":"افراد را با این باور مشترک به هم پیوند می‌دهیم: هر قدم برای جهانی مهربان‌تر ارزشمند است.",
+"Care for animals":"مراقبت از حیوانات","Our first social-impact focus is supporting homeless dogs and cats through responsible, transparent partnerships with animal-care groups.":"نخستین هدف اجتماعی ما حمایت مسئولانه و شفاف از سگ‌ها و گربه‌های بی‌سرپرست با همکاری گروه‌های مراقبت از حیوانات است.",
+"More than a prize. <span class=\"gold\">A shared purpose.</span>":"فراتر از جایزه؛ <span class=\"gold\">هدف مشترک.</span>",
+"The platform is being developed in clear stages. Any future prize activity will launch only after the relevant legal, fairness and payment requirements are met.":"این پلتفرم مرحله‌به‌مرحله توسعه می‌یابد. هرگونه فعالیت جایزه‌ای در آینده، تنها پس از رعایت الزامات قانونی، انصاف و پرداخت آغاز خواهد شد.",
+"Join the community":"به جامعه بپیوندید","Discover the mission, follow updates and learn how the platform works.":"با مأموریت آشنا شوید، اخبار را دنبال کنید و با شیوه کار پلتفرم آشنا شوید.",
+"Meaningful experiences":"تجربه‌های ارزشمند","Explore future activities and prize opportunities when they are available in your region.":"فعالیت‌ها و فرصت‌های آینده را در صورت ارائه در منطقه خود بررسی کنید.",
+"Help animals":"به حیوانات کمک کنید","Follow verified projects and see clear updates about support delivered to animal-care partners.":"پروژه‌های تأییدشده را دنبال کنید و گزارش روشن حمایت‌های انجام‌شده را ببینید.",
+"Trust comes first":"اعتماد در اولویت است","Kindness deserves <span class=\"gold\">transparency.</span>":"مهربانی شایسته <span class=\"gold\">شفافیت است.</span>",
+"We believe people should be able to understand where support goes and how projects are carried out.":"باور داریم همه باید بدانند حمایت‌ها کجا هزینه می‌شوند و پروژه‌ها چگونه اجرا می‌شوند.",
+"<strong>Our promise:</strong> We will publish project details and evidence of support as verified information becomes available. No donation totals, winners or payments will be displayed unless they have actually occurred and can be substantiated.":"<strong>تعهد ما:</strong> جزئیات پروژه‌ها و مدارک حمایت را پس از تأیید منتشر می‌کنیم. هیچ مبلغ کمک، برنده یا پرداختی را پیش از وقوع واقعی و قابل اثبات اعلام نخواهیم کرد.",
+"Be part of the beginning":"از آغاز این مسیر همراه شوید","Let's make kindness <span class=\"gold\">go further.</span>":"بیایید مهربانی را <span class=\"gold\">گسترده‌تر کنیم.</span>",
+"ONE CENT WORLD is at the beginning of its journey. Follow the mission as we build a fair, responsible and compassionate global platform.":"ONE CENT WORLD در آغاز مسیر خود است. همراه ما باشید تا بستری جهانی، منصفانه، مسئولانه و مهربان بسازیم.",
+"Follow our journey":"همراه مسیر ما باشید","ONE CENT initiatives":"فعالیت‌های ONE CENT","Our <span class=\"gold\">campaigns</span>":"<span class=\"gold\">کمپین‌های</span> ما",
+"Follow active campaigns and their verified progress.":"کمپین‌های فعال و روند تأییدشده آن‌ها را دنبال کنید.",
+"SUPPORT OUR MISSION":"از مأموریت ما حمایت کنید","Support Animals <span class=\"gold\">with Crypto</span>":"حمایت از حیوانات <span class=\"gold\">با رمزارز</span>",
+"Your support helps us build a more compassionate world.":"حمایت شما به ساخت جهانی مهربان‌تر کمک می‌کند.",
+"Ethereum Network (ERC20)":"شبکه اتریوم (ERC20)","Accepted currencies: ETH and USDT (ERC20) only.":"ارزهای قابل قبول: فقط ETH و USDT روی شبکه ERC20.",
+"View Wallet on Etherscan":"مشاهده کیف پول در Etherscan","TON Network":"شبکه TON","Accepted currency: TON":"ارز قابل قبول: TON",
+"Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"فقط ETH یا USDT را روی شبکه اتریوم (ERC20) ارسال کنید. پس از ارسال، هش تراکنش را در فرم زیر وارد کنید. پیش از ثبت کمک، تراکنش در بلاک‌چین بررسی می‌شود و فقط پرداخت تأییدشده در مجموع کمپین محاسبه خواهد شد. هش تراکنش را نگه دارید.",
+"Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"فقط TON را روی شبکه TON ارسال کنید. پس از ارسال، هش تراکنش را در فرم زیر وارد کنید. پیش از ثبت کمک، تراکنش در بلاک‌چین بررسی می‌شود و فقط پرداخت تأییدشده در مجموع کمپین محاسبه خواهد شد. هش تراکنش را نگه دارید.",
+"Copy TON Wallet Address":"کپی آدرس کیف پول TON","Verify Your Donation":"تأیید کمک مالی",
+"Thank you for supporting animals. Submit your transaction details below.":"از حمایت شما از حیوانات سپاسگزاریم. اطلاعات تراکنش را در زیر وارد کنید.",
+"Cryptocurrency":"ارز دیجیتال","Select currency":"انتخاب ارز","Transaction ID (Hash)":"شناسه تراکنش (Hash)",
+"Your name (optional)":"نام شما (اختیاری)","Verify Donation":"تأیید کمک مالی"
+},
+ar: {
+"Our mission":"مهمتنا","The platform":"المنصة","Animal care":"رعاية الحيوانات","Transparency":"الشفافية",
+"A world connected by kindness":"عالم يجمعه اللطف",
+"One Chance.<br><em>One Kindness.</em><br>One World.":"فرصة واحدة.<br><em>عمل خير واحد.</em><br>عالم واحد.",
+"A global community bringing people together through meaningful experiences, exciting opportunities and real support for animals in need.":"مجتمع عالمي يجمع الناس من خلال تجارب هادفة وفرص مميزة ودعم حقيقي للحيوانات المحتاجة.",
+"Discover our mission":"اكتشف مهمتنا","Support animal care":"ادعم رعاية الحيوانات",
+"A new kind of global community — built on trust, fairness and compassion.":"مجتمع عالمي جديد يقوم على الثقة والإنصاف والرحمة.",
+"Why we exist":"لماذا نحن هنا","Small actions can create <span class=\"gold\">a bigger change.</span>":"الأفعال الصغيرة تصنع <span class=\"gold\">تغييراً كبيراً.</span>",
+"ONE CENT WORLD is being built as a platform where participation can create positive experiences for people and practical help for animals.":"يجري بناء ONE CENT WORLD كمنصة تتيح المشاركة في تجارب إيجابية وتقديم مساعدة عملية للحيوانات.",
+"A worldwide community":"مجتمع عالمي","Bring people together across borders around a shared belief: every contribution to a kinder world matters.":"نجمع الناس عبر الحدود حول إيمان مشترك: كل مساهمة لعالم أكثر لطفاً لها قيمة.",
+"Care for animals":"رعاية الحيوانات","Our first social-impact focus is supporting homeless dogs and cats through responsible, transparent partnerships with animal-care groups.":"ينصب تركيزنا الاجتماعي الأول على دعم الكلاب والقطط المشردة من خلال شراكات مسؤولة وشفافة مع مجموعات رعاية الحيوانات.",
+"More than a prize. <span class=\"gold\">A shared purpose.</span>":"أكثر من جائزة؛ <span class=\"gold\">هدف مشترك.</span>",
+"The platform is being developed in clear stages. Any future prize activity will launch only after the relevant legal, fairness and payment requirements are met.":"يجري تطوير المنصة على مراحل واضحة. ولن تبدأ أي أنشطة جوائز مستقبلية إلا بعد استيفاء المتطلبات القانونية ومتطلبات العدالة والدفع.",
+"Join the community":"انضم إلى المجتمع","Discover the mission, follow updates and learn how the platform works.":"اكتشف الرسالة وتابع التحديثات وتعرّف على طريقة عمل المنصة.",
+"Meaningful experiences":"تجارب هادفة","Explore future activities and prize opportunities when they are available in your region.":"استكشف الأنشطة والفرص المستقبلية عند توفرها في منطقتك.",
+"Help animals":"ساعد الحيوانات","Follow verified projects and see clear updates about support delivered to animal-care partners.":"تابع المشاريع التي تم التحقق منها واطلع على تحديثات واضحة حول الدعم المقدم.",
+"Trust comes first":"الثقة أولاً","Kindness deserves <span class=\"gold\">transparency.</span>":"اللطف يستحق <span class=\"gold\">الشفافية.</span>",
+"We believe people should be able to understand where support goes and how projects are carried out.":"نؤمن بأن من حق الجميع معرفة وجهة الدعم وكيفية تنفيذ المشاريع.",
+"<strong>Our promise:</strong> We will publish project details and evidence of support as verified information becomes available. No donation totals, winners or payments will be displayed unless they have actually occurred and can be substantiated.":"<strong>وعدنا:</strong> سننشر تفاصيل المشاريع وأدلة الدعم عند توفر معلومات مؤكدة. ولن نعرض إجماليات التبرعات أو الفائزين أو المدفوعات إلا إذا حدثت فعلاً وأمكن إثباتها.",
+"Be part of the beginning":"كن جزءاً من البداية","Let's make kindness <span class=\"gold\">go further.</span>":"لنجعل اللطف <span class=\"gold\">أوسع أثراً.</span>",
+"ONE CENT WORLD is at the beginning of its journey. Follow the mission as we build a fair, responsible and compassionate global platform.":"تبدأ ONE CENT WORLD رحلتها الآن. تابع مهمتنا بينما نبني منصة عالمية عادلة ومسؤولة ورحيمة.",
+"Follow our journey":"تابع رحلتنا","ONE CENT initiatives":"مبادرات ONE CENT","Our <span class=\"gold\">campaigns</span>":"<span class=\"gold\">حملاتنا</span>",
+"Follow active campaigns and their verified progress.":"تابع الحملات النشطة وتقدمها المؤكد.",
+"SUPPORT OUR MISSION":"ادعم مهمتنا","Support Animals <span class=\"gold\">with Crypto</span>":"ادعم الحيوانات <span class=\"gold\">بالعملات الرقمية</span>",
+"Your support helps us build a more compassionate world.":"يساعد دعمك في بناء عالم أكثر رحمة.",
+"Ethereum Network (ERC20)":"شبكة Ethereum (ERC20)","Accepted currencies: ETH and USDT (ERC20) only.":"العملات المقبولة: ETH وUSDT على شبكة ERC20 فقط.",
+"View Wallet on Etherscan":"عرض المحفظة على Etherscan","TON Network":"شبكة TON","Accepted currency: TON":"العملة المقبولة: TON",
+"Send ETH or USDT only on Ethereum (ERC20). After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"أرسل ETH أو USDT فقط عبر شبكة Ethereum (ERC20). بعد الإرسال، أدخل معرّف المعاملة أدناه. نتحقق من المعاملة على البلوكشين قبل تسجيل التبرع، ولا تُضاف إلى إجمالي الحملة إلا المدفوعات المؤكدة. احتفظ بمعرّف المعاملة.",
+"Send TON only on the TON network. After sending, submit your transaction hash below. We check the blockchain before recording a donation; only confirmed payments update campaign totals. Keep your transaction hash.":"أرسل TON فقط عبر شبكة TON. بعد الإرسال، أدخل معرّف المعاملة أدناه. نتحقق من المعاملة على البلوكشين قبل تسجيل التبرع، ولا تُضاف إلى إجمالي الحملة إلا المدفوعات المؤكدة. احتفظ بمعرّف المعاملة.",
+"Copy TON Wallet Address":"نسخ عنوان محفظة TON","Verify Your Donation":"تأكيد تبرعك",
+"Thank you for supporting animals. Submit your transaction details below.":"شكراً لدعم الحيوانات. أرسل تفاصيل معاملتك أدناه.",
+"Cryptocurrency":"العملة الرقمية","Select currency":"اختر العملة","Transaction ID (Hash)":"معرّف المعاملة (Hash)",
+"Your name (optional)":"اسمك (اختياري)","Verify Donation":"تأكيد التبرع"
+}
+};
+function oneCentSetLanguage(lang){
+  const dict=ONECENT_TRANSLATIONS[lang] || null;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="en"?"ltr":"rtl";
+  document.body.dir=lang==="en"?"ltr":"rtl";
+  document.querySelectorAll("[data-language]").forEach(b=>{
+    b.classList.toggle("active",b.dataset.language===lang);
+    b.setAttribute("aria-pressed",b.dataset.language===lang?"true":"false");
+  });
+  // Translate text-only elements. Never replace container innerHTML here:
+  // doing so would recreate the language buttons and remove their click listeners.
+  document.querySelectorAll("body *").forEach(el=>{
+    if(el.children.length===0){
+      const original=el.getAttribute("data-en-html") || el.innerHTML;
+      if(!el.hasAttribute("data-en-html")) el.setAttribute("data-en-html",original);
+      el.innerHTML=lang==="en"?original:(dict && dict[original]!==undefined?dict[original]:original);
+    }
+  });
+  window.oneCentCurrentLanguage=lang;
+  try{localStorage.setItem("onecent-language",lang)}catch(e){}
+}
+document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>oneCentSetLanguage(b.dataset.language)));
+let oneCentInitial="en";try{oneCentInitial=localStorage.getItem("onecent-language")||"en"}catch(e){}
+oneCentSetLanguage(oneCentInitial);
+</script>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<script>
+// Add your Supabase Project URL and publishable (or anon) key below.
+const SUPABASE_URL = "https://vsqevsqfaygesgomykut.supabase.co";
+const SUPABASE_KEY = "sb_publishable_ZKtmtPVRvy9w4hkSRrHSqg_oPnf3q0c";
+
+async function loadCampaigns() {
+  const target = document.getElementById('campaign-list');
+  if (SUPABASE_URL.includes('PASTE_') || SUPABASE_KEY.includes('PASTE_')) {
+    target.innerHTML = '<p class="campaign-empty">Campaigns will appear here after the Supabase connection details are added.</p>';
+    return;
+  }
+  try {
+    const endpoint = SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/campaigns?select=id,title:Title,description,goal_amount,raised_amount,image_url,status&status=eq.active&order=created_at.desc';
+    const response = await fetch(endpoint,{headers: {'apikey': SUPABASE_KEY}});
+    if (!response.ok) {
+  const details = await response.text();
+  throw new Error('HTTP ' + response.status + ': ' + details);
+}
+    const rows = await response.json();
+    if (!rows.length) { target.innerHTML = '<p class="campaign-empty">There are no active campaigns published yet.</p>'; return; }
+    target.innerHTML = rows.map(c => {
+      const goal = Number(c.goal_amount || 0), raised = Number(c.raised_amount || 0);
+      const pct = goal > 0 ? Math.max(0, Math.min(100, raised / goal * 100)) : 0;
+      const image = c.image_url ? '<img loading="lazy" src="' + escapeHtml(c.image_url) + '" alt="">' : '';
+      return '<article class="campaign-card">' + image + '<div class="campaign-content"><h3>' + escapeHtml(c.title || 'Campaign') + '</h3><p>' + escapeHtml(c.description || '') + '</p><div class="campaign-numbers"><span>Raised: ' + raised.toLocaleString() + '</span><span>Goal: ' + goal.toLocaleString() + '</span></div><div class="campaign-track"><span style="width:' + pct + '%"></span></div><small class="sub">' + Math.round(pct) + (window.oneCentCurrentLanguage==='fa'?'٪ از هدف':window.oneCentCurrentLanguage==='ar'?'٪ من الهدف':'% of goal') + '</small></div></article>';
+    }).join('');
+  } catch (error) {
+    target.innerHTML = '<p class="campaign-empty">Connection error: ' + escapeHtml(error.message) + '</p>';
+    console.error('ONE CENT campaigns:', error);
+  }
+}
+function escapeHtml(value) {
+  return String(value).replace(/[&<>\"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));
+}
+loadCampaigns();
+  document.getElementById('donation-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const message = document.getElementById('donation-message');
+  const currency = document.getElementById('donation-currency').value;
+  const tx = document.getElementById('donation-tx').value.trim();
+  const name = document.getElementById('donor-name').value.trim();
+
+  message.textContent = 'Submitting...';
+
+  try {
+    
+const response = await fetch(
+  SUPABASE_URL + '/functions/v1/verify-donation',
+  {
+    method: 'POST',
+    headers: {
+      'apikey': SUPABASE_KEY,
+      'Authorization': 'Bearer ' + SUPABASE_KEY,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      transaction_id: tx,
+      currency: currency,
+      donor_name: name || 'Anonymous'
+    })
+  }
+);
+
+const result = await response.json();
+
+if (!response.ok || !result.success) {
+  throw new Error(result.error || 'Donation verification failed');
+}
+
+
+    message.textContent =
+  'Donation verified successfully! ' +
+  result.usd_amount + ' USD received.';
+    this.reset();
+
+  } catch (error) {
+    message.textContent = 'Error: ' + error.message;
+  }
+});
+</script>
+
+</body>
+</html>
