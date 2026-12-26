@@ -399,7 +399,7 @@ const response = await fetch(
       'Content-Type': 'application/json'
     },
     body: JSON.stringify({
-      transactionHash: tx,
+      transaction_id: tx,
       currency: currency,
       donor_name: name || 'Anonymous'
     })
