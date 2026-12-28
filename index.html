@@ -224,6 +224,23 @@
     View Wallet on TronScan
   </a>
 </div>
+    <div class="card">
+  <h3>Solana Network</h3>
+  <p>Accepted currency: SOL</p>
+  <p style="overflow-wrap:anywhere;margin:20px 0;">EerpwAbWd8iLEyjuG4kNgwjY9jGGfkvvRxhcHCxh9xFY</p>
+  <button class="btn primary" type="button" onclick="navigator.clipboard.writeText('EerpwAbWd8iLEyjuG4kNgwjY9jGGfkvvRxhcHCxh9xFY')">Copy SOL Wallet Address</button>
+  <p style="margin-top:20px;font-size:13px;">Send SOL only on Solana Mainnet. After sending, submit your transaction signature below.</p>
+  <a class="btn primary" target="_blank" rel="noopener" href="https://explorer.solana.com/address/EerpwAbWd8iLEyjuG4kNgwjY9jGGfkvvRxhcHCxh9xFY">View Wallet on Solana Explorer</a>
+</div>
+
+<div class="card">
+  <h3>Litecoin Network</h3>
+  <p>Accepted currency: LTC</p>
+  <p style="overflow-wrap:anywhere;margin:20px 0;">ltc1q5gump540sczm2ywqrd7meeq2tpvzeuc5av49xp</p>
+  <button class="btn primary" type="button" onclick="navigator.clipboard.writeText('ltc1q5gump540sczm2ywqrd7meeq2tpvzeuc5av49xp')">Copy LTC Wallet Address</button>
+  <p style="margin-top:20px;font-size:13px;">Send LTC only on Litecoin Mainnet. After sending, submit your transaction ID below.</p>
+  <a class="btn primary" target="_blank" rel="noopener" href="https://blockchair.com/litecoin/address/ltc1q5gump540sczm2ywqrd7meeq2tpvzeuc5av49xp">View Wallet on Litecoin Explorer</a>
+</div>
 
   </div>
   
@@ -239,6 +256,8 @@
       <option value="USDT">USDT (ERC20)</option>
       <option value="TON">TON</option>
       <option value="TRX">TRX (TRON)</option>
+      <option value="SOL">SOL (Solana)</option>
+<option value="LTC">LTC (Litecoin)</option>
     </select>
 
     <label>Transaction ID (Hash)</label>
