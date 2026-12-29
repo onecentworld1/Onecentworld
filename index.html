@@ -25,7 +25,7 @@
     .brand{font-weight:800;letter-spacing:2px;font-size:19px}.brand span{color:var(--gold)}
     nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--gold)}
     .language-switch{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-    .language-switch,.lang{position:relative;z-index:10;pointer-events:auto}.lang{border:1px solid var(--line);padding:8px 12px;border-radius:30px;color:var(--gold);font-size:12px;background:transparent;cursor:pointer}
+    .lang{border:1px solid var(--line);padding:8px 12px;border-radius:30px;color:var(--gold);font-size:12px;background:transparent;cursor:pointer}
     .lang.active{background:var(--gold);color:#171710}
     body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
     body[dir="rtl"] nav,body[dir="rtl"] .foot{direction:rtl}
@@ -57,7 +57,7 @@
     .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     .campaign-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
     .campaign-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}
-    .campaign-card img{width:100%;height:180px;object-fit:cover;display:block;background:var(--panel2)}
+    .campaign-card img{width:100%;height:auto;max-height:none;object-fit:contain;display:block;background:var(--panel2)}
     .campaign-content{padding:20px}.campaign-content h3{margin:0 0 9px;font-size:21px}
     .campaign-content p{color:var(--muted);margin:0 0 15px;white-space:pre-line}
     .campaign-numbers{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
@@ -253,18 +253,16 @@ ar: {
 }
 };
 
-/* Save the original page text once. Language switching uses delegated clicks,
-   so rebuilding any translated HTML can never disconnect the language controls. */
-let oneCentOriginalsPrepared=false;
+/* Capture every element's original English HTML before translating anything.
+   This lets parent elements containing spans, strong, em and br be translated too,
+   while preserving the language buttons and their event listeners. */
 function oneCentPrepareOriginalText(){
-  if(oneCentOriginalsPrepared) return;
   document.querySelectorAll("body *").forEach(el=>{
     if(!el.hasAttribute("data-en-html")) el.setAttribute("data-en-html",el.innerHTML);
     if(el.matches("input[placeholder],textarea[placeholder]") && !el.hasAttribute("data-en-placeholder")){
       el.setAttribute("data-en-placeholder",el.getAttribute("placeholder") || "");
     }
   });
-  oneCentOriginalsPrepared=true;
 }
 function oneCentSetLanguage(lang){
   if(!["en","fa","ar"].includes(lang)) lang="en";
@@ -279,24 +277,13 @@ function oneCentSetLanguage(lang){
     b.setAttribute("aria-pressed",active?"true":"false");
   });
   const elements=Array.from(document.querySelectorAll("body *"));
-  // Deepest elements first. Do not rewrite unchanged containers or language buttons.
+  // Deepest elements first; translations always use the saved English original.
   for(let i=elements.length-1;i>=0;i--){
     const el=elements[i];
-    if(el.matches("[data-language]")) continue;
     const original=el.getAttribute("data-en-html");
     if(original===null) continue;
-    if(lang==="en"){
-      if(el.getAttribute("data-onecent-translated")==="true"){
-        el.innerHTML=original;
-        el.removeAttribute("data-onecent-translated");
-      }
-    }else if(Object.prototype.hasOwnProperty.call(dict,original)){
-      const translated=dict[original];
-      if(el.innerHTML!==translated){
-        el.innerHTML=translated;
-        el.setAttribute("data-onecent-translated","true");
-      }
-    }
+    if(lang==="en") el.innerHTML=original;
+    else if(Object.prototype.hasOwnProperty.call(dict,original)) el.innerHTML=dict[original];
   }
   document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el=>{
     const original=el.getAttribute("data-en-placeholder") || "";
@@ -306,13 +293,7 @@ function oneCentSetLanguage(lang){
   try{localStorage.setItem("onecent-language",lang)}catch(e){}
   if(typeof renderCampaigns==="function") renderCampaigns();
 }
-// Delegated handler remains active even if translated parent HTML is rebuilt.
-document.addEventListener("click",function(event){
-  const button=event.target.closest && event.target.closest("[data-language]");
-  if(!button) return;
-  event.preventDefault();
-  oneCentSetLanguage(button.dataset.language);
-});
+document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>oneCentSetLanguage(b.dataset.language)));
 let oneCentInitial="en";
 try{oneCentInitial=localStorage.getItem("onecent-language")||"en"}catch(e){}
 oneCentSetLanguage(oneCentInitial);
